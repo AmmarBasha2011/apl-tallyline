@@ -1,0 +1,20 @@
+{
+  "name": "tallyline",
+  "package": "tallyline",
+  "version": "1.0.0",
+  "title": "مكتبة tallyline — مكتبة tallyline للغة APL للغة APL",
+  "description": "مكتبة tallyline للغة APL. كلمات عربية للغة APL تلف حزمة tallyline.",
+  "entry": "tallyline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tallyline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tallyline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tallyline"
+}
