@@ -3,7 +3,7 @@
  "package": "tallyline",
  "version": "1.0.0",
  "title": "مكتبة tallyline للغة APL",
- "description": "مكتبة tallyline للغة APL. كلمات عربية للغة APL تلف حزمة tallyline.",
+ "description": "احتساب استهلاك الرموز وتكلفتها يوميًا بأسماء عربية: السجل والتسعير.",
  "entry": "tallyline_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
